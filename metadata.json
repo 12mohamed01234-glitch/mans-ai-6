@@ -1,0 +1,5 @@
+{
+  "name": "Mans AI",
+  "description": "A personal AI chat assistant powered by the Gemini API, designed to provide a seamless and intelligent conversational experience, just like ChatGPT.",
+  "requestFramePermissions": []
+}
